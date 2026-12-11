@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohamed &amp; Mariam — Engagement Celebration</title>
+  <meta name="description" content="Together with their families, Mohamed &amp; Mariam joyfully invite you to their engagement celebration on Friday, January 8, 2027 in Wahet Al-Shorouk, Cairo." />
+  <meta property="og:title" content="Mohamed &amp; Mariam — Engagement Celebration" />
+  <meta property="og:description" content="Friday, January 8, 2027 · Wahet Al-Shorouk, Cairo · Kindly RSVP" />
+  <meta property="og:type" content="website" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            sage: {
+              DEFAULT: '#34493A',
+              dark: '#26362B',
+              light: '#4C6653',
+              muted: '#6E8574',
+              tint: '#EBF0EC',
+              whisper: '#F4F7F4'
+            },
+            ivory: {
+              DEFAULT: '#FAF9F6',
+              card: '#FFFFFF',
+              border: '#DCE3DD'
+            }
+          },
+          fontFamily: {
+            script: ['"Alex Brush"', 'cursive'],
+            mono: ['"Space Mono"', 'monospace'],
+            serif: ['"Cormorant Garamond"', 'serif']
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      background-color: #FAF9F6;
+      color: #34493A;
+      background-image: radial-gradient(#34493A0d 1px, transparent 1px);
+      background-size: 24px 24px;
+    }
+
+    /* Delicate paper texture & subtle elevation */
+    .stationery-card {
+      background-color: #FFFFFF;
+      box-shadow:
+        0 20px 50px -15px rgba(52, 73, 58, 0.09),
+        0 4px 16px -4px rgba(52, 73, 58, 0.05),
+        inset 0 0 0 1px rgba(52, 73, 58, 0.08);
+    }
+
+    /* Calligraphic flourish styling matching the template */
+    .couple-name {
+      font-family: 'Alex Brush', cursive;
+      font-weight: 400;
+      line-height: 1.05;
+      color: #34493A;
+    }
+
+    .stationery-caps {
+      font-family: 'Space Mono', monospace;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #34493A;
+    }
+
+    /* Custom subtle scrollbar */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #FAF9F6;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #B8C7BC;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #34493A;
+    }
+
+    @keyframes fadeSlideUp {
+      from {
+        opacity: 0;
+        transform: translateY(14px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .animate-fade-up {
+      animation: fadeSlideUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    /* Smooth accordion transition for +1 input */
+    .plus-one-drawer {
+      transition: all 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+      overflow: hidden;
+    }
+  </style>
+</head>
+<body class="min-h-screen antialiased selection:bg-sage selection:text-white flex flex-col">
+
+  <!-- Reusable SVG Ribbon Bow Symbol Definition (matching IMG_1277.jpeg hand-drawn coquette bow style) -->
+  <svg width="0" height="0" class="hidden" aria-hidden="true">
+    <defs>
+      <g id="corner-ribbon-bow">
+        <!-- Flowing top horizontal ribbon tail -->
+        <path d="M 48 39 C 72 24, 96 14, 118 22 C 132 27, 144 23, 152 17 C 149 23, 147 26, 150 30 C 138 35, 126 35, 113 30 C 94 23, 72 33, 52 44"
+              fill="none" stroke="#34493A" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M 88 26 C 102 22, 115 25, 126 28"
+              fill="none" stroke="#34493A" stroke-width="0.75" stroke-linecap="round" opacity="0.7" />
+
+        <!-- Flowing left vertical ribbon tail -->
+        <path d="M 39 48 C 24 72, 14 96, 22 118 C 27 132, 23 144, 17 152 C 23 149, 26 147, 30 150 C 35 138, 35 126, 30 113 C 23 94, 33 72, 44 52"
+              fill="none" stroke="#34493A" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M 26 88 C 22 102, 25 115, 28 126"
+              fill="none" stroke="#34493A" stroke-width="0.75" stroke-linecap="round" opacity="0.7" />
+
+        <!-- Upper-right bow loop -->
+        <path d="M 44 41 C 38 22, 52 11, 61 19 C 69 26, 61 40, 48 44"
+              fill="#FFFFFF" stroke="#34493A" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M 46 37 C 44 26, 51 20, 56 24 C 60 28, 55 36, 48 41"
+              fill="none" stroke="#34493A" stroke-width="0.85" stroke-linecap="round" />
+
+        <!-- Lower-left bow loop -->
+        <path d="M 41 44 C 22 38, 11 52, 19 61 C 26 69, 40 61, 44 48"
+              fill="#FFFFFF" stroke="#34493A" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M 37 46 C 26 44, 20 51, 24 56 C 28 60, 36 55, 41 48"
+              fill="none" stroke="#34493A" stroke-width="0.85" stroke-linecap="round" />
+
+        <!-- Central delicate ribbon knot -->
+        <path d="M 40 42 C 42 38, 48 39, 50 43 C 51 47, 47 51, 43 50 C 39 48, 38 45, 40 42 Z"
+              fill="#FFFFFF" stroke="#34493A" stroke-width="1.25" stroke-linejoin="round" />
+        <path d="M 42 43 C 44 45, 46 46, 48 47"
+              fill="none" stroke="#34493A" stroke-width="0.8" stroke-linecap="round" />
+      </g>
+
+      <!-- Small horizontal ribbon divider motif -->
+      <g id="mini-ribbon-divider">
+        <path d="M 10 20 C 35 16, 60 23, 82 20" fill="none" stroke="#34493A" stroke-width="1" stroke-linecap="round" />
+        <path d="M 118 20 C 140 23, 165 16, 190 20" fill="none" stroke="#34493A" stroke-width="1" stroke-linecap="round" />
+        <!-- Left loop -->
+        <path d="M 97 20 C 86 10, 79 16, 84 22 C 88 27, 95 23, 98 20" fill="none" stroke="#34493A" stroke-width="1.1" stroke-linecap="round" />
+        <!-- Right loop -->
+        <path d="M 103 20 C 114 10, 121 16, 116 22 C 112 27, 105 23, 102 20" fill="none" stroke="#34493A" stroke-width="1.1" stroke-linecap="round" />
+        <!-- Center knot -->
+        <circle cx="100" cy="20" r="3" fill="#FFFFFF" stroke="#34493A" stroke-width="1.1" />
+        <!-- Tails -->
+        <path d="M 98 22 C 94 28, 90 31, 86 32" fill="none" stroke="#34493A" stroke-width="1" stroke-linecap="round" />
+        <path d="M 102 22 C 106 28, 110 31, 114 32" fill="none" stroke="#34493A" stroke-width="1" stroke-linecap="round" />
+      </g>
+    </defs>
+  </svg>
+
+  <!-- Floating Minimal Top Navigation -->
+  <header class="sticky top-0 z-40 backdrop-blur-md bg-ivory/90 border-b border-ivory-border/80">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 h-14 flex items-center justify-between gap-2">
+      <a href="#invitation" class="font-script text-2xl sm:text-3xl text-sage hover:opacity-80 transition">
+        M &amp; M
+      </a>
+
+      <nav class="flex items-center gap-1 sm:gap-2 text-[11px] sm:text-xs font-mono tracking-wider uppercase">
+        <a href="#invitation" class="px-2.5 py-1.5 rounded-full hover:bg-sage-tint transition text-sage">Invitation</a>
+        <a href="#details" class="px-2.5 py-1.5 rounded-full hover:bg-sage-tint transition text-sage">Details</a>
+        <a href="#rsvp" class="px-2.5 py-1.5 rounded-full bg-sage text-white hover:bg-sage-dark transition shadow-sm">RSVP</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content Container -->
+  <main class="flex-1 w-full max-w-2xl mx-auto px-4 sm:px-6 py-8 sm:py-12 space-y-12 sm:space-y-16">
+
+    <!-- ========================================================= -->
+    <!-- SECTION 1: FRONT PAGE INVITATION CARD (Matches IMG_1277)  -->
+    <!-- ========================================================= -->
+    <section id="invitation" class="animate-fade-up">
+      <div class="stationery-card relative rounded-2xl sm:rounded-3xl px-6 py-14 sm:px-14 sm:py-20 overflow-hidden">
+
+        <!-- Top-Left Ribbon Bow -->
+        <svg class="absolute top-3 left-3 sm:top-5 sm:left-5 w-28 h-28 sm:w-40 sm:h-40 pointer-events-none select-none" viewBox="0 0 165 165" aria-hidden="true">
+          <use href="#corner-ribbon-bow" />
+        </svg>
+
+        <!-- Top-Right Ribbon Bow (Mirrored horizontally) -->
+        <svg class="absolute top-3 right-3 sm:top-5 sm:right-5 w-28 h-28 sm:w-40 sm:h-40 pointer-events-none select-none -scale-x-100" viewBox="0 0 165 165" aria-hidden="true">
+          <use href="#corner-ribbon-bow" />
+        </svg>
+
+        <!-- Bottom-Left Ribbon Bow (Mirrored vertically) -->
+        <svg class="absolute bottom-3 left-3 sm:bottom-5 sm:left-5 w-28 h-28 sm:w-40 sm:h-40 pointer-events-none select-none -scale-y-100" viewBox="0 0 165 165" aria-hidden="true">
+          <use href="#corner-ribbon-bow" />
+        </svg>
+
+        <!-- Bottom-Right Ribbon Bow (Mirrored horizontally & vertically) -->
+        <svg class="absolute bottom-3 right-3 sm:bottom-5 sm:right-5 w-28 h-28 sm:w-40 sm:h-40 pointer-events-none select-none -scale-x-100 -scale-y-100" viewBox="0 0 165 165" aria-hidden="true">
+          <use href="#corner-ribbon-bow" />
+        </svg>
+
+        <!-- Invitation Center Typography (Faithful to IMG_1277.jpeg) -->
+        <div class="relative z-10 flex flex-col items-center text-center py-6 sm:py-8">
+          <p class="stationery-caps text-xs sm:text-sm leading-relaxed tracking-[0.2em] mb-8 sm:mb-10">
+            TOGETHER WITH THEIR<br />FAMILIES
+          </p>
+
+          <h1 class="couple-name text-6xl sm:text-7xl md:text-8xl tracking-normal select-none">
+            Mohamed
+          </h1>
+
+          <div class="couple-name text-5xl sm:text-6xl my-2 sm:my-3 select-none" aria-label="and">
+            &amp;
+          </div>
+
+          <h2 class="couple-name text-6xl sm:text-7xl md:text-8xl tracking-normal mb-10 sm:mb-12 select-none">
+            Mariam
+          </h2>
+
+          <p class="stationery-caps text-xs sm:text-sm leading-[1.85] tracking-[0.18em] max-w-xs sm:max-w-sm mb-8 sm:mb-10">
+            JOYFULLY INVITE YOU<br />
+            TO THEIR ENGAGEMENT<br />
+            CELEBRATION
+          </p>
+
+          <div class="flex flex-col items-center">
+            <span id="heroMonthDisplay" class="stationery-caps text-sm sm:text-base tracking-[0.22em] mb-1">
+              JANUARY
+            </span>
+            <span id="heroDayDisplay" class="font-mono font-bold text-4xl sm:text-5xl text-sage tracking-wider leading-none">
+              08
+            </span>
+            <span id="heroYearSubtitle" class="font-mono text-[11px] tracking-[0.25em] text-sage-muted mt-2 uppercase">
+              2027 &bull; SAVE THE DATE
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Subtle Scroll Prompt -->
+      <div class="flex justify-center mt-5">
+        <a href="#details" class="group inline-flex flex-col items-center gap-1 text-[11px] font-mono uppercase tracking-[0.2em] text-sage-muted hover:text-sage transition">
+          <span>Scroll for Details &amp; RSVP</span>
+          <svg class="w-4 h-4 animate-bounce" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+          </svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- SECTION 2: CEREMONY DETAILS & LIVE COUNTDOWN              -->
+    <!-- ========================================================= -->
+    <section id="details" class="stationery-card rounded-2xl sm:rounded-3xl p-6 sm:p-10 relative">
+      <div class="flex flex-col items-center text-center">
+        <svg class="w-44 h-9 mb-2" viewBox="0 0 200 40" aria-hidden="true">
+          <use href="#mini-ribbon-divider" />
+        </svg>
+
+        <span class="stationery-caps text-[11px] tracking-[0.24em] text-sage-muted">THE CELEBRATION</span>
+        <h3 class="font-script text-4xl sm:text-5xl text-sage mt-1 mb-6">When &amp; Where</h3>
+
+        <!-- Live Countdown Grid -->
+        <div id="countdownContainer" class="grid grid-cols-4 gap-2 sm:gap-4 w-full max-w-md mb-8">
+          <div class="rounded-2xl bg-sage-whisper border border-ivory-border py-3 px-2">
+            <div id="cdDays" class="font-mono font-bold text-xl sm:text-2xl text-sage">--</div>
+            <div class="font-mono text-[10px] uppercase tracking-widest text-sage-muted mt-0.5">Days</div>
+          </div>
+          <div class="rounded-2xl bg-sage-whisper border border-ivory-border py-3 px-2">
+            <div id="cdHours" class="font-mono font-bold text-xl sm:text-2xl text-sage">--</div>
+            <div class="font-mono text-[10px] uppercase tracking-widest text-sage-muted mt-0.5">Hours</div>
+          </div>
+          <div class="rounded-2xl bg-sage-whisper border border-ivory-border py-3 px-2">
+            <div id="cdMins" class="font-mono font-bold text-xl sm:text-2xl text-sage">--</div>
+            <div class="font-mono text-[10px] uppercase tracking-widest text-sage-muted mt-0.5">Mins</div>
+          </div>
+          <div class="rounded-2xl bg-sage-whisper border border-ivory-border py-3 px-2">
+            <div id="cdSecs" class="font-mono font-bold text-xl sm:text-2xl text-sage">--</div>
+            <div class="font-mono text-[10px] uppercase tracking-widest text-sage-muted mt-0.5">Secs</div>
+          </div>
+        </div>
+
+        <!-- Event Details Display -->
+        <div id="eventDetailsView" class="w-full grid grid-cols-1 sm:grid-cols-2 gap-4 text-left">
+          <div class="rounded-2xl border border-ivory-border bg-ivory/60 p-5 flex items-start gap-3.5">
+            <div class="w-9 h-9 rounded-full bg-sage-tint flex items-center justify-center shrink-0 text-sage">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+              </svg>
+            </div>
+            <div>
+              <p class="font-mono text-[10px] uppercase tracking-[0.2em] text-sage-muted">Date &amp; Time</p>
+              <p id="dispDate" class="font-serif text-lg font-semibold text-sage mt-0.5">Friday, January 8, 2027</p>
+              <p id="dispTime" class="font-mono text-xs text-sage-light mt-0.5">3:00 PM — 8:00 PM</p>
+            </div>
+          </div>
+
+          <div class="rounded-2xl border border-ivory-border bg-ivory/60 p-5 flex items-start gap-3.5">
+            <div class="w-9 h-9 rounded-full bg-sage-tint flex items-center justify-center shrink-0 text-sage">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+              </svg>
+            </div>
+            <div class="flex-1 min-w-0">
+              <p class="font-mono text-[10px] uppercase tracking-[0.2em] text-sage-muted">Venue</p>
+              <p id="dispVenue" class="font-serif text-lg font-semibold text-sage mt-0.5">Villa No. 26, Wahet Al-Shorouk</p>
+              <p id="dispAddress" class="font-mono text-xs text-sage-light mt-0.5 break-words">Al Shorouk 1, Cairo</p>
+              <a id="dispMapLink" href="https://maps.app.goo.gl/miqnFBxVBexWyxDR9" target="_blank" rel="noopener noreferrer"
+                 class="inline-flex items-center gap-1 font-mono text-[11px] underline underline-offset-4 text-sage hover:text-sage-dark mt-1.5">
+                <span>Open in Maps</span>
+                <svg class="w-3 h-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- SECTION 3: INTERACTIVE RSVP FORM WITH PLUS ONE            -->
+    <!-- ========================================================= -->
+    <section id="rsvp" class="stationery-card rounded-2xl sm:rounded-3xl p-6 sm:p-10 relative overflow-hidden">
+      <!-- Subtle corner accents -->
+      <svg class="absolute -top-2 -left-2 w-24 h-24 opacity-45 pointer-events-none" viewBox="0 0 165 165" aria-hidden="true">
+        <use href="#corner-ribbon-bow" />
+      </svg>
+      <svg class="absolute -top-2 -right-2 w-24 h-24 opacity-45 pointer-events-none -scale-x-100" viewBox="0 0 165 165" aria-hidden="true">
+        <use href="#corner-ribbon-bow" />
+      </svg>
+
+      <div class="relative z-10 max-w-lg mx-auto">
+        <div class="text-center mb-8">
+          <span class="stationery-caps text-[11px] tracking-[0.24em] text-sage-muted">KINDLY RESPOND</span>
+          <h3 class="font-script text-4xl sm:text-5xl text-sage mt-1">R.S.V.P.</h3>
+          <p class="font-serif italic text-base sm:text-lg text-sage-light mt-1">
+            We would be honored to celebrate this special evening with you.
+          </p>
+        </div>
+
+        <!-- RSVP Form -->
+        <form id="rsvpForm" class="space-y-5" novalidate>
+          <div class="hidden" aria-hidden="true">
+            <label>Leave this empty <input type="text" id="website" name="website" tabindex="-1" autocomplete="off" /></label>
+          </div>
+          <!-- Guest Full Name -->
+          <div>
+            <label for="guestName" class="block font-mono text-[11px] uppercase tracking-[0.16em] text-sage mb-2">
+              Your Full Name <span class="text-red-700">*</span>
+            </label>
+            <input
+              type="text"
+              id="guestName"
+              name="guestName"
+              required
+              placeholder="e.g., Layla Hassan"
+              class="w-full rounded-xl border border-ivory-border bg-ivory/50 px-4 py-3 font-serif text-lg text-sage placeholder:text-sage-muted/50 focus:bg-white focus:outline-none focus:border-sage focus:ring-2 focus:ring-sage/10 transition"
+            />
+          </div>
+
+          <!-- Attendance Radio Cards -->
+          <div>
+            <span class="block font-mono text-[11px] uppercase tracking-[0.16em] text-sage mb-2">
+              Will You Be Attending? <span class="text-red-700">*</span>
+            </span>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <label class="cursor-pointer">
+                <input type="radio" name="attending" value="yes" checked class="peer sr-only" />
+                <div class="rounded-xl border border-ivory-border bg-ivory/40 p-3.5 text-center transition peer-checked:border-sage peer-checked:bg-sage-tint/70 peer-checked:shadow-sm hover:border-sage/50">
+                  <span class="block font-serif text-lg font-semibold text-sage">Joyfully Accepts</span>
+                  <span class="block font-mono text-[10px] uppercase tracking-wider text-sage-muted mt-0.5">Can't wait to celebrate</span>
+                </div>
+              </label>
+
+              <label class="cursor-pointer">
+                <input type="radio" name="attending" value="no" class="peer sr-only" />
+                <div class="rounded-xl border border-ivory-border bg-ivory/40 p-3.5 text-center transition peer-checked:border-sage peer-checked:bg-sage-tint/70 peer-checked:shadow-sm hover:border-sage/50">
+                  <span class="block font-serif text-lg font-semibold text-sage">Regretfully Declines</span>
+                  <span class="block font-mono text-[10px] uppercase tracking-wider text-sage-muted mt-0.5">Sending warm wishes</span>
+                </div>
+              </label>
+            </div>
+          </div>
+
+          <!-- Plus One Selection (Shown when attending = yes) -->
+          <div id="plusOneSection" class="space-y-3 pt-1">
+            <span class="block font-mono text-[11px] uppercase tracking-[0.16em] text-sage">
+              Are You Bringing a Plus One (+1)?
+            </span>
+            <div class="grid grid-cols-2 gap-3">
+              <label class="cursor-pointer">
+                <input type="radio" name="hasPlusOne" value="no" checked class="peer sr-only" />
+                <div class="rounded-xl border border-ivory-border bg-ivory/40 py-3 px-3 text-center transition peer-checked:border-sage peer-checked:bg-sage-tint/70 hover:border-sage/50">
+                  <span class="block font-mono text-xs font-bold text-sage">No, Just Me</span>
+                  <span class="block font-mono text-[10px] text-sage-muted mt-0.5">1 Guest</span>
+                </div>
+              </label>
+
+              <label class="cursor-pointer">
+                <input type="radio" name="hasPlusOne" value="yes" class="peer sr-only" />
+                <div class="rounded-xl border border-ivory-border bg-ivory/40 py-3 px-3 text-center transition peer-checked:border-sage peer-checked:bg-sage-tint/70 hover:border-sage/50">
+                  <span class="block font-mono text-xs font-bold text-sage">Yes, +1 Guest</span>
+                  <span class="block font-mono text-[10px] text-sage-muted mt-0.5">2 Guests Total</span>
+                </div>
+              </label>
+            </div>
+
+            <!-- Plus One Name Drawer -->
+            <div id="plusOneNameWrapper" class="hidden pt-1">
+              <div class="rounded-xl bg-sage-whisper border border-sage/20 p-4">
+                <label for="plusOneName" class="block font-mono text-[11px] uppercase tracking-[0.14em] text-sage mb-1.5">
+                  Plus One's Full Name <span class="text-sage-muted">(Optional)</span>
+                </label>
+                <input
+                  type="text"
+                  id="plusOneName"
+                  name="plusOneName"
+                  placeholder="e.g., Omar El-Masry"
+                  class="w-full rounded-xl border border-ivory-border bg-white px-3.5 py-2.5 font-serif text-base text-sage placeholder:text-sage-muted/50 focus:outline-none focus:border-sage transition"
+                />
+              </div>
+            </div>
+          </div>
+
+          <!-- Optional Note / Wishes -->
+          <div>
+            <label for="guestMessage" class="block font-mono text-[11px] uppercase tracking-[0.16em] text-sage mb-2">
+              Wishes for Mohamed &amp; Mariam <span class="text-sage-muted">(Optional)</span>
+            </label>
+            <textarea
+              id="guestMessage"
+              name="guestMessage"
+              rows="2"
+              placeholder="Write a sweet note or mention any dietary notes..."
+              class="w-full rounded-xl border border-ivory-border bg-ivory/50 px-4 py-2.5 font-serif text-base text-sage placeholder:text-sage-muted/50 focus:bg-white focus:outline-none focus:border-sage focus:ring-2 focus:ring-sage/10 transition"
+            ></textarea>
+          </div>
+
+          <!-- Submit Button -->
+          <div class="pt-2">
+            <button
+              type="submit"
+              id="submitRsvpBtn"
+              class="w-full py-3.5 px-6 rounded-full bg-sage text-white font-mono text-xs uppercase tracking-[0.2em] hover:bg-sage-dark active:scale-[0.99] transition shadow-md shadow-sage/15 flex items-center justify-center gap-2"
+            >
+              <span>Send RSVP</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </button>
+          </div>
+        </form>
+
+        <!-- Confirmation View (Shown after successful submission) -->
+        <div id="rsvpSuccessView" class="hidden text-center py-6 space-y-5 animate-fade-up">
+          <div class="w-14 h-14 rounded-full bg-sage-tint text-sage mx-auto flex items-center justify-center">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+            </svg>
+          </div>
+
+          <div>
+            <p class="stationery-caps text-[11px] tracking-[0.2em] text-sage-muted">RSVP RECEIVED</p>
+            <h4 id="confirmTitle" class="font-script text-4xl text-sage mt-1">Thank You!</h4>
+            <p id="confirmSubtitle" class="font-serif text-lg text-sage-light mt-2 max-w-md mx-auto"></p>
+          </div>
+
+          <div id="confirmSummaryBox" class="rounded-2xl bg-sage-whisper border border-ivory-border p-4 max-w-sm mx-auto text-left font-mono text-xs space-y-1.5 text-sage">
+            <!-- Populated dynamically -->
+          </div>
+
+          <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
+            <button type="button" id="downloadIcsBtn"
+              class="px-5 py-2.5 rounded-full bg-sage text-white font-mono text-xs uppercase tracking-wider hover:bg-sage-dark transition shadow-sm inline-flex items-center gap-2">
+              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+              </svg>
+              <span>Add to Calendar</span>
+            </button>
+
+            <a id="googleCalLink" href="#" target="_blank" rel="noopener noreferrer"
+              class="px-5 py-2.5 rounded-full border border-sage/30 text-sage font-mono text-xs uppercase tracking-wider hover:bg-sage-tint transition inline-flex items-center gap-2">
+              <span>Google Calendar</span>
+            </a>
+
+            <button type="button" id="submitAnotherRsvpBtn"
+              class="px-5 py-2.5 rounded-full border border-sage/30 text-sage font-mono text-xs uppercase tracking-wider hover:bg-sage-tint transition">
+              Submit Another RSVP
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Minimal Stationery Footer with Direct Host Dashboard Access -->
+  <footer class="border-t border-ivory-border bg-white/80 py-8 px-4 text-center">
+    <div class="max-w-2xl mx-auto flex flex-col items-center gap-3">
+      <p class="font-script text-3xl text-sage">Mohamed &amp; Mariam</p>
+      <p id="footerDateLine" class="font-mono text-[11px] uppercase tracking-[0.2em] text-sage-muted">January 08 &bull; Engagement Celebration</p>
+    </div>
+  </footer>
+
+  <!-- Toast Notification Container (No browser alert() used) -->
+  <div id="toastBanner" class="fixed bottom-5 right-5 z-50 hidden items-center gap-2.5 px-4 py-3 rounded-2xl bg-sage text-white font-mono text-xs shadow-xl border border-white/10">
+    <span id="toastMessage">Saved</span>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- RSVP LOGIC — replies go to the host's private Google Sheet -->
+  <!-- ========================================================= -->
+  <script>
+  {
+    // Paste your Apps Script web app URL here (ends in /exec).
+    const APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzfNb-8v12gs9_bW3ncae_w0ix3HGp_XJQNYXtQ2X5GpJ1GGB5-Jvt58f348_BvW0Uv/exec';
+
+    const EVENT = {
+      title: 'Mohamed & Mariam — Engagement Celebration',
+      description: 'Together with their families, Mohamed & Mariam joyfully invite you to their engagement celebration.',
+      location: 'Villa No. 26, Wahet Al-Shorouk, Al Shorouk 1, Cairo',
+      mapUrl: 'https://maps.app.goo.gl/miqnFBxVBexWyxDR9',
+      // Friday 8 January 2027, 3:00 PM – 8:00 PM Cairo time (UTC+2)
+      start: new Date('2027-01-08T15:00:00+02:00'),
+      end: new Date('2027-01-08T20:00:00+02:00')
+    };
+
+    const $ = (id) => document.getElementById(id);
+
+    function escapeHtml(value) {
+      return String(value ?? '')
+        .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+    }
+
+    let toastTimer = null;
+    function showToast(message) {
+      const banner = $('toastBanner');
+      $('toastMessage').textContent = message;
+      banner.classList.remove('hidden');
+      banner.classList.add('flex');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        banner.classList.add('hidden');
+        banner.classList.remove('flex');
+      }, 3200);
+    }
+
+    // ---------- Countdown ----------
+    function updateTimer() {
+      let diff = Math.max(0, EVENT.start.getTime() - Date.now());
+      const days = Math.floor(diff / 86400000); diff -= days * 86400000;
+      const hours = Math.floor(diff / 3600000); diff -= hours * 3600000;
+      const mins = Math.floor(diff / 60000); diff -= mins * 60000;
+      const secs = Math.floor(diff / 1000);
+      $('cdDays').textContent = String(days).padStart(2, '0');
+      $('cdHours').textContent = String(hours).padStart(2, '0');
+      $('cdMins').textContent = String(mins).padStart(2, '0');
+      $('cdSecs').textContent = String(secs).padStart(2, '0');
+    }
+
+    // ---------- Calendar ----------
+    function toUtcStamp(date) {
+      return date.toISOString().replace(/[-:]/g, '').split('.')[0] + 'Z';
+    }
+
+    function icsEscape(text) {
+      return String(text).replace(/\\/g, '\\\\').replace(/([,;])/g, '\\$1').replace(/\n/g, '\\n');
+    }
+
+    function downloadIcs() {
+      const ics = [
+        'BEGIN:VCALENDAR',
+        'VERSION:2.0',
+        'PRODID:-//Mohamed and Mariam//Engagement Invitation//EN',
+        'CALSCALE:GREGORIAN',
+        'METHOD:PUBLISH',
+        'BEGIN:VEVENT',
+        `UID:20270108-engagement@mohamed-mariam`,
+        `DTSTAMP:${toUtcStamp(new Date())}`,
+        `DTSTART:${toUtcStamp(EVENT.start)}`,
+        `DTEND:${toUtcStamp(EVENT.end)}`,
+        `SUMMARY:${icsEscape(EVENT.title)}`,
+        `LOCATION:${icsEscape(EVENT.location)}`,
+        `DESCRIPTION:${icsEscape(EVENT.description + '\nMap: ' + EVENT.mapUrl)}`,
+        'END:VEVENT',
+        'END:VCALENDAR'
+      ].join('\r\n');
+
+      const blob = new Blob([ics], { type: 'text/calendar;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'Mohamed-Mariam-Engagement.ics';
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    }
+
+    function googleCalendarUrl() {
+      const params = new URLSearchParams({
+        action: 'TEMPLATE',
+        text: EVENT.title,
+        dates: `${toUtcStamp(EVENT.start)}/${toUtcStamp(EVENT.end)}`,
+        details: `${EVENT.description}\nMap: ${EVENT.mapUrl}`,
+        location: EVENT.location,
+        ctz: 'Africa/Cairo'
+      });
+      return 'https://calendar.google.com/calendar/render?' + params.toString();
+    }
+
+    // ---------- RSVP form ----------
+    function getRadio(name) {
+      const el = document.querySelector(`input[name="${name}"]:checked`);
+      return el ? el.value : null;
+    }
+
+    function syncFormVisibility() {
+      const attending = getRadio('attending') === 'yes';
+      const withPlusOne = getRadio('hasPlusOne') === 'yes';
+      $('plusOneSection').classList.toggle('hidden', !attending);
+      $('plusOneNameWrapper').classList.toggle('hidden', !(attending && withPlusOne));
+    }
+
+    async function sendToSheet(record) {
+      if (!/^https:\/\/script\.google\.com\/macros\/s\/.+\/exec$/.test(APPS_SCRIPT_URL)) {
+        throw new Error('not-configured');
+      }
+      // A plain-text body keeps this a "simple" request, so the browser
+      // doesn't need a CORS preflight that Apps Script can't answer.
+      const res = await fetch(APPS_SCRIPT_URL, {
+        method: 'POST',
+        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+        body: JSON.stringify(record)
+      });
+      const out = await res.json();
+      if (!out.ok) throw new Error(out.error || 'save-failed');
+      return out;
+    }
+
+    async function submitRsvp(e) {
+      e.preventDefault();
+      const name = $('guestName').value.trim();
+      if (!name) {
+        showToast('Please enter your full name');
+        $('guestName').focus();
+        return;
+      }
+
+      const attending = getRadio('attending') === 'yes';
+      const hasPlusOne = attending && getRadio('hasPlusOne') === 'yes';
+      const record = {
+        name,
+        attending,
+        hasPlusOne,
+        plusOneName: hasPlusOne ? $('plusOneName').value.trim() : '',
+        message: $('guestMessage').value.trim(),
+        website: $('website').value // honeypot: real guests leave it empty
+      };
+
+      const btn = $('submitRsvpBtn');
+      const label = btn.querySelector('span');
+      btn.disabled = true;
+      btn.classList.add('opacity-70', 'cursor-wait');
+      label.textContent = 'Sending…';
+
+      try {
+        await sendToSheet(record);
+        showConfirmation(record);
+      } catch (err) {
+        console.error(err);
+        showToast(err.message === 'not-configured'
+          ? 'RSVPs are not connected yet — please try again later.'
+          : 'Could not send your RSVP. Please check your connection and try again.');
+      } finally {
+        btn.disabled = false;
+        btn.classList.remove('opacity-70', 'cursor-wait');
+        label.textContent = 'Send RSVP';
+      }
+    }
+
+    function showConfirmation(record) {
+      const firstName = record.name.split(/\s+/)[0];
+      $('confirmTitle').textContent = `Thank You, ${firstName}!`;
+      $('confirmSubtitle').textContent = record.attending
+        ? 'Your RSVP has been received. We can’t wait to celebrate with you!'
+        : 'We’ll miss you dearly — thank you for your warm wishes.';
+
+      const rows = [
+        ['Guest', record.name],
+        ['Status', record.attending ? 'Joyfully Accepts' : 'Regretfully Declines']
+      ];
+      if (record.attending) {
+        rows.push(['Plus One', record.hasPlusOne ? (record.plusOneName || 'Yes') : 'None']);
+        const size = record.hasPlusOne ? 2 : 1;
+        rows.push(['Party Size', `${size} ${size === 1 ? 'guest' : 'guests'}`]);
+      }
+      if (record.message) rows.push(['Note', record.message]);
+
+      $('confirmSummaryBox').innerHTML = rows.map(([k, v]) => `
+        <div class="flex gap-3">
+          <span class="w-24 shrink-0 uppercase tracking-wider text-sage-muted">${escapeHtml(k)}</span>
+          <span class="flex-1 break-words">${escapeHtml(v)}</span>
+        </div>`).join('');
+
+      $('downloadIcsBtn').classList.toggle('hidden', !record.attending);
+      $('googleCalLink').classList.toggle('hidden', !record.attending);
+      $('rsvpForm').classList.add('hidden');
+      $('rsvpSuccessView').classList.remove('hidden');
+      $('rsvp').scrollIntoView({ behavior: 'smooth', block: 'start' });
+
+      $('rsvpForm').reset();
+      syncFormVisibility();
+    }
+
+    function resetForAnother() {
+      $('rsvpSuccessView').classList.add('hidden');
+      $('rsvpForm').classList.remove('hidden');
+      $('guestName').focus();
+    }
+
+    // ---------- Wire up ----------
+    document.querySelectorAll('input[name="attending"], input[name="hasPlusOne"]')
+      .forEach((el) => el.addEventListener('change', syncFormVisibility));
+    $('rsvpForm').addEventListener('submit', submitRsvp);
+    $('submitAnotherRsvpBtn').addEventListener('click', resetForAnother);
+    $('downloadIcsBtn').addEventListener('click', downloadIcs);
+    $('googleCalLink').href = googleCalendarUrl();
+
+    syncFormVisibility();
+    updateTimer();
+    setInterval(updateTimer, 1000);
+  }
+  </script>
+</body>
+</html>
